@@ -1,0 +1,28 @@
+body{
+    background:url("https://64.media.tumblr.com/24214285e326b6000b51383bff7477b0/76ed26bd2a539ff4-b0/s400x600/b1496fa816dfded100057e236bd6b768ecae371e.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: "Libertinus Keyboard", system-ui;
+}
+
+h1{
+    display:flex;
+    align-items:center;
+    margin-top:200px;
+    justify-content: center;
+}
+
+button{
+    height: 50px;
+    width: 90px;
+    color:rgb(139, 12, 190);
+    border:dotted blueviolet;
+    font-size: large;
+    
+    
+}
+a{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+}

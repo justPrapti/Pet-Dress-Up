@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Pet-Piglets</title>
+    <style>
+        body{
+    background:url("https://i.pinimg.com/originals/b3/4c/6d/b34c6d303ec26925c10f89f05af89b4c.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction:column;2
+    min-height: 100vh;
+}
+
+.draggable{
+    position:absolute;
+    width:100px;
+    cursor:grab;
+}
+
+#glasses{
+    width:300px;
+    height:120px;
+}
+h1{
+    display:flex;
+    justify-items: center;
+    align-items:center;
+}
+button{
+    height: 50px;
+    width: 90px;
+    color:rgb(139, 12, 190);
+    border:dotted blueviolet;
+    font-size: large;
+    
+}
+
+footer{
+    margin-top:auto;
+    display:flex;
+    justify-content: space-between;
+}
+
+#main{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+}
+    </style>
+
+</head>
+<body>
+<h1>You got pet piglets!</h1>
+<h2>Groom your pet using the given items</h2>
+<img src="pig.png" id="main">
+<div>
+<img src="glasses.png" class="draggable" id="glasses">
+<img src="bow.png" class="draggable" id="bow">
+<img src="specs.png" class="draggable" id="specs">
+<img src="moustache.png" class="draggable" id="moustache">
+<img src="jb.png" class="draggable" id="jb">
+<img src="butterfly.png" class="draggable" id="butterfly">
+<img src="devil.png" class="draggable" id="devil">
+<img src="balloons.png" class="draggable" id="balloons">
+<img src="blush.png" class="draggable" id="blush">
+<img src="kuromi.png" class="draggable" id="kuromi">
+<img src="leaf.png" class="draggable" id="leaf">
+<img src="mirror.png" class="draggable" id="mirror">
+<img src="pinkbow.png" class="draggable" id="pinkbow">
+<img src="tie.png" class="draggable" id="tie">
+<img src="wand.png" class="draggable" id="wand">
+</div>
+
+
+
+<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script> -->
+<script src="cat.js"></script>
+
+<footer>
+    <a href="file:///C:/Users/manoj/OneDrive/Documents/Prapti%20college%20docs/ARYA/Tasks/Virtual%20Pet/vp.html"><button>Back</button></a>
+    <a href="file:///C:/Users/manoj/OneDrive/Documents/Prapti%20college%20docs/ARYA/Tasks/Virtual%20Pet/exit.html"><button>Exit</button></a>
+</footer>
+</body>
+</html>
+

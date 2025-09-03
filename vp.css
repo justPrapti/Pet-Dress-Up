@@ -1,0 +1,36 @@
+.libertinus-keyboard-regular {
+  font-family: "Libertinus Keyboard", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    
+    background:url("https://64.media.tumblr.com/2f654195c30b418c16d136e152996d07/3194196d40673c02-77/s400x600/6a42095aa6864635df85463eff22bbb3f67953bf.gif");
+    background-repeat:no-repeat;
+    background-size: cover;
+    font-family: "Libertinus Keyboard", system-ui;
+
+  /* Loading: */
+    /* https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzNkNnZpZGhra3JrbzNnaXd4OG44dG9tYWsxZ3ZlN3JpejBhcnZzdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/t4cCKrEkociVYDJrrr/giphy.gif */
+}
+
+div{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    margin-top: 100px;
+}
+
+button{
+    height: 50px;
+    width: 90px;
+    color:rgb(139, 12, 190);
+    border:dotted blueviolet;
+    font-size: large;
+    
+}
+h1{
+    text-align: center;
+}

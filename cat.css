@@ -1,0 +1,45 @@
+body{
+    background-image:url("https://i.pinimg.com/originals/0e/fc/de/0efcde5c3e14dbe85601148625e8942b.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: sans-serif;
+    min-height: 100vh;       
+    display: flex;
+    flex-direction: column;
+}
+
+.draggable{
+    position:absolute;
+    width:100px;
+    cursor:grab;
+    margin-top:200px;
+}
+
+#glasses{
+    width:200px;
+    height:120px;
+}
+h1{
+    display:flex;
+    justify-items: center;
+}
+button{
+    height: 50px;
+    width: 90px;
+    color:rgb(139, 12, 190);
+    border:dotted blueviolet;
+    font-size: large;
+    
+}
+
+footer{
+    display:flex;
+    justify-content: space-between;
+    margin-top: auto;
+}
+#main{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+}
